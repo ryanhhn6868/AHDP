@@ -165,6 +165,16 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preFillFocus }) 
 
           {/* Right Column: Simple Digital Audit Enquiry Form */}
           <div className="lg:col-span-7 bg-[#FFFFFF] rounded-xl border border-[#E8E4DA] p-6 sm:p-8 shadow-sm">
+            <div
+              role="note"
+              className="mb-6 p-4 rounded-lg bg-[#FAF8F5] border border-[#345C49]/30 flex items-start gap-3 text-xs sm:text-sm text-[#0D1929] leading-relaxed"
+            >
+              <Info className="w-4 h-4 text-[#345C49] shrink-0 mt-0.5" aria-hidden="true" />
+              <p className="font-medium">
+                For demonstration purposes only. Please use fictional information and do not enter real personal or contact details.
+              </p>
+            </div>
+
             {isSubmitted ? (
               <div className="py-6 space-y-5" role="status" aria-live="polite">
                 <div className="flex items-center gap-3">

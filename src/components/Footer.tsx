@@ -78,6 +78,13 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           </div>
         </div>
 
+        {/* Academic Prototype Disclaimer */}
+        <div className="py-6 border-b border-[#FAF8F5]/10">
+          <p className="text-xs sm:text-sm text-[#FAF8F5]/90 leading-relaxed max-w-4xl">
+            This website is a student-created prototype developed for an academic assessment at Flinders University. The business, products and services presented are fictional and are not available for purchase or commercial engagement. This website is intended for educational purposes only.
+          </p>
+        </div>
+
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#FAF8F5]/60">
           <div>
